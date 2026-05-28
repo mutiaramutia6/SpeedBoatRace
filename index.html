@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Speed Boat Race</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- START SCREEN -->
+  <div id="startScreen" class="screen active">
+    <h1>🚤 Speed Boat Race</h1>
+    <p>Klik perahu secepat mungkin untuk menang!</p>
+    <button id="startBtn">Mulai Game</button>
+  </div>
+
+  <!-- GAME SCREEN -->
+  <div id="gameScreen" class="hidden">
+
+    <div class="finish-line">FINISH</div>
+
+    <div id="track">
+
+      <div id="enemyBoat" class="boat enemy">
+        LAWAN
+      </div>
+
+      <div id="playerBoat" class="boat player">
+        ANDA
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- WIN SCREEN -->
+  <div id="winScreen" class="screen hidden">
+    <h1>🏆 YOU WIN!</h1>
+    <button onclick="restartGame()">Main Lagi</button>
+  </div>
+
+  <!-- LOSE SCREEN -->
+  <div id="loseScreen" class="screen hidden">
+    <h1>💀 YOU LOSE!</h1>
+    <button onclick="restartGame()">Coba Lagi</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  overflow: hidden;
+  background: #87ceeb;
+}
+
+/* SCREEN */
+.screen {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.active {
+  display: flex;
+}
+
+button {
+  padding: 12px 24px;
+  border: none;
+  background: orange;
+  color: white;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* GAME AREA */
+#gameScreen {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  background-image: url("assets/water-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* TRACK */
+#track {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* FINISH */
+.finish-line {
+  position: absolute;
+  top: 40px;
+  width: 100%;
+  height: 60px;
+  background: repeating-linear-gradient(
+    45deg,
+    white 0px,
+    white 20px,
+    black 20px,
+    black 40px
+  );
+
+  color: blue;
+  font-size: 40px;
+  font-weight: bold;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 2;
+}
+
+/* BOAT */
+.boat {
+  width: 110px;
+  height: 150px;
+
+  position: absolute;
+
+  bottom: 30px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: transparent;
+  cursor: pointer;
+
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: transform 0.05s;
+}
+
+.boat:active {
+  transform: scale(0.95);
+}
+
+.player {
+  left: 55%;
+  background-image: url("assets/player-boat.png");
+}
+
+.enemy {
+  left: 35%;
+  background-image: url("assets/enemy-boat.png");
+}
